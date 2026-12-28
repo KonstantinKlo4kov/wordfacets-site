@@ -39,11 +39,11 @@ body {
 
 .page { max-width: 44rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
 
-header, footer { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; align-items: baseline; justify-content: space-between; }
+header, footer { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; align-items: center; justify-content: space-between; }
 header { margin-bottom: 3rem; }
 footer { margin-top: 4rem; color: var(--muted); font-size: 0.9375rem; }
 
-.name { font-weight: 800; font-size: 1.25rem; color: var(--text); text-decoration: none; }
+.name { display: inline-flex; align-items: center; gap: 0.625rem; font-weight: 800; font-size: 1.25rem; color: var(--text); text-decoration: none; }
 
 a { color: var(--accent); text-underline-offset: 0.2em; }
 a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
